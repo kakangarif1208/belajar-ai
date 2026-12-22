@@ -66,7 +66,7 @@ footer{color:var(--mut);font-size:12px;text-align:center;padding:28px 0 8px}
 
 <section class="hero">
 <div class="tx">
-<div class="hi">✦ Halo, Kakang Arif!</div>
+<div class="hi">✦ Halo, teman-teman!</div>
 <h2>Mau belajar<br>apa <em>hari ini?</em></h2>
 <div class="search"><input id="q" type="search" placeholder="Coba cari “kecilkan video”"><button id="go" aria-label="Cari">→</button></div>
 <div class="quick">
@@ -99,38 +99,38 @@ const CATS=[
 {id:"code",ic:"</>",name:"Coding & Pengujian"},
 {id:"agent",ic:"🤖",name:"Agen AI & MCP"}];
 const RES=[
-{n:"FFmpeg",c:"video",pick:1,d:"Kecilkan, potong, gabung, dan ubah format video dari terminal. Fondasi pipeline Kang Story.",u:"https://ffmpeg.org/"},
+{n:"FFmpeg",c:"video",pick:1,d:"Kecilkan, potong, gabung, dan ubah format video dari terminal. Fondasi pipeline video kreator.",u:"https://ffmpeg.org/"},
 {n:"Motion Canvas",c:"video",pick:1,d:"Animasi vektor prosedural TypeScript untuk panel penjelasan dan infografis sejarah.",u:"https://motioncanvas.io/"},
 {n:"Manim Community",c:"video",d:"Animasi explainer Python gaya 3Blue1Brown untuk fakta dan timeline.",u:"https://www.manim.community/"},
 {n:"GSAP",c:"video",pick:1,d:"Library animasi web timeline, standar industri untuk gerak halus di browser.",u:"https://gsap.com/"},
 {n:"anime.js",c:"video",d:"Library animasi JavaScript ringan untuk SVG, DOM, dan objek.",u:"https://animejs.com/"},
-{n:"Blender",c:"video",pick:1,d:"Suite 3D gratis: modeling, animasi, render. Dipakai Si Justin di Kaggle.",u:"https://www.blender.org/"},
+{n:"Blender",c:"video",pick:1,d:"Suite 3D gratis: modeling, animasi, render. Bisa dijalankan lokal atau di cloud GPU.",u:"https://www.blender.org/"},
 {n:"Pencil2D",c:"design",d:"Animator hand-drawn 2D ringan, bitmap dan vektor.",u:"https://www.pencil2d.org/"},
 {n:"OpenToonz",c:"design",d:"Suite animasi 2D studio, warisan workflow Ghibli, gratis.",u:"https://opentoonz.github.io/e/"},
 {n:"Synfig Studio",c:"design",d:"Animasi vektor 2D dengan bone rig dan tweening.",u:"https://www.synfig.org/"},
 {n:"Figma",c:"design",d:"Desain UI/UX kolaboratif di browser, gratis untuk mulai.",u:"https://www.figma.com/"},
-{n:"React",c:"code",pick:1,d:"Library UI komponen untuk web modern, dasar banyak Space kita.",u:"https://react.dev/"},
-{n:"Three.js",c:"code",d:"Grafis 3D di browser, mesin Desa Kakang.",u:"https://threejs.org/"},
-{n:"Supabase",c:"code",pick:1,d:"Database Postgres, auth, dan Row Level Security untuk game online.",u:"https://supabase.com/"},
+{n:"React",c:"code",pick:1,d:"Library UI komponen untuk web modern, dasar banyak aplikasi web modern.",u:"https://react.dev/"},
+{n:"Three.js",c:"code",d:"Grafis 3D interaktif langsung di browser.",u:"https://threejs.org/"},
+{n:"Supabase",c:"code",pick:1,d:"Database Postgres, auth, dan Row Level Security untuk aplikasi web dan mobile.",u:"https://supabase.com/"},
 {n:"Trail of Bits Skills",c:"code",pick:1,d:"Metodologi audit keamanan defensif untuk memeriksa kode sendiri.",u:"https://github.com/trailofbits/skills"},
 {n:"GitHub",c:"code",d:"Hosting kode, GitHub Pages untuk web publik seperti situs ini.",u:"https://github.com/"},
 {n:"Model Context Protocol",c:"agent",pick:1,d:"Standar menghubungkan agen AI ke tools dan data lewat MCP.",u:"https://modelcontextprotocol.io/"},
-{n:"Hugging Face",c:"agent",d:"Model, dataset, dan Spaces AI: TRELLIS, Kokoro, dan kawan-kawan.",u:"https://huggingface.co/"},
-{n:"Kaggle",c:"agent",d:"GPU gratis untuk notebook: Blender dan AnimateDiff kita jalan di sini.",u:"https://www.kaggle.com/"},
+{n:"Hugging Face",c:"agent",d:"Model, dataset, dan Spaces AI: model teks, gambar, suara, dan video.",u:"https://huggingface.co/"},
+{n:"Kaggle",c:"agent",d:"GPU gratis untuk notebook: untuk eksperimen AI dan render 3D.",u:"https://www.kaggle.com/"},
 {n:"Remotion",c:"video",d:"Video programatik dengan React, render headless.",u:"https://www.remotion.dev/"}];
 const TUTS=[
-{t:"Jalur Video Animasi 2D",s:["Pilih gaya: hand-drawn, stickman, atau motion comic","Tulis script 30 detik dengan hook 3 detik pertama","Generate suara narasi Edge TTS Ardi","Render frame dengan Python Pillow / Motion Canvas","Tambah caption karaoke dan musik","Audit frame: kaki, tangan, loudness","Nilai di HP sebelum upload"]},
-{t:"Jalur Web Publik GitHub Pages",s:["Buat repo publik di GitHub","Tulis index.html satu file","Push ke branch main","Aktifkan Settings → Pages → Deploy from branch","Buka URL github.io dan tes di HP"]},
-{t:"Jalur Audit Keamanan Kode Sendiri",s:["Pahami codebase per fungsi (audit context)","Review diff tiap publish (differential review)","Cek default tidak aman dan RLS Supabase","Verifikasi temuan, saring false positive","Catat hasil audit sebelum klaim beres"]},
-{t:"Jalur Agen AI & MCP",s:["Pahami konsep tool calling","Baca dokumentasi MCP resmi","Audit skill pihak ketiga sebelum instal","Instal hanya subset yang aman","Tes di proyek kecil dulu"]},
-{t:"Jalur Blender di Kaggle",s:["Verifikasi akun Kaggle untuk GPU","Buat notebook, nyalakan GPU T4 dan Internet","Unduh Blender portable resmi","Import model GLB Si Justin","Render sampel, nilai di HP"]}];
+{t:"Jalur Video Animasi 2D",s:["Pilih gaya: hand-drawn, stickman, atau motion comic","Tulis script 30 detik dengan hook 3 detik pertama","Generate suara narasi dengan text-to-speech","Render frame dengan Python Pillow / Motion Canvas","Tambah caption karaoke dan musik","Audit frame: gerakan, sinkron suara, loudness","Tonton hasil akhir sebelum upload"]},
+{t:"Jalur Web Publik GitHub Pages",s:["Buat repo publik di GitHub","Tulis index.html satu file","Push ke branch main","Aktifkan Settings → Pages → Deploy from branch","Buka URL github.io dan tes di berbagai perangkat"]},
+{t:"Jalur Audit Keamanan Kode Sendiri",s:["Pahami codebase per fungsi (audit context)","Review diff tiap publish (differential review)","Cek default tidak aman dan izin akses database","Verifikasi temuan, saring false positive","Catat hasil audit dan perbaiki temuan nyata"]},
+{t:"Jalur Agen AI & MCP",s:["Pahami konsep tool calling","Baca dokumentasi MCP resmi","Audit skill pihak ketiga sebelum instal","Instal hanya subset yang aman","Tes di proyek kecil dulu sebelum dipakai luas"]},
+{t:"Jalur Blender di Kaggle",s:["Verifikasi akun Kaggle untuk GPU","Buat notebook, nyalakan GPU T4 dan Internet","Unduh Blender portable resmi","Import model 3D format GLB","Render sampel dan periksa hasilnya"]}];
 const PROMPTS=[
 {t:"Audit Repo Sebelum Instal",p:"Audit repo ini read-only: baca SKILL.md dan semua script, cek network call, API key, auto-install, lisensi, dan risiko. Jangan instal atau jalankan apa pun. Beri verdict: aman diinstal, pelajari polanya saja, atau tolak."},
 {t:"Script Shorts Sejarah 30 Detik",p:"Buat script video pendek 30 detik tentang [topik sejarah]: hook 3 detik, satu fakta mengejutkan, panel penjelasan melayang, penutup satu kalimat motivasi. Bahasa Indonesia santai."},
-{t:"Review Bug Sebelum Publish",p:"Review perubahan ini seperti auditor: cari bug, HUD tertutup, regresi, dan risiko keamanan. Pisahkan temuan nyata dari false positive. Jangan klaim beres sebelum dites di HP."},
-{t:"Jelaskan Seperti Sahabat",p:"Jelaskan [topik] dengan bahasa Indonesia santai seperti sahabat, beri contoh nyata, lalu satu langkah praktik kecil yang bisa kucoba hari ini."},
-{t:"Rencana Satu per Satu",p:"Pecah tujuan ini jadi langkah kecil berurutan. Kerjakan satu per satu, sampel dulu, tunggu penilaiku di HP sebelum lanjut ke langkah berikutnya: [tujuan]"},
-{t:"Caption dan Hashtag Shorts",p:"Buat 3 pilihan caption dan hashtag untuk video tentang [topik], gaya Kang Story: hangat, singkat, tanpa clickbait berlebihan."}];
+{t:"Review Bug Sebelum Publish",p:"Review perubahan ini seperti auditor: cari bug, tampilan tertutup elemen lain, regresi, dan risiko keamanan. Pisahkan temuan nyata dari false positive. Beri langkah reproduksi dan saran perbaikan."},
+{t:"Jelaskan dengan Sederhana",p:"Jelaskan [topik] dengan bahasa Indonesia yang sederhana, beri contoh nyata, lalu satu langkah praktik kecil yang bisa dicoba hari ini."},
+{t:"Rencana Satu per Satu",p:"Pecah tujuan ini jadi langkah kecil berurutan. Kerjakan satu per satu, sampel dulu, periksa hasil tiap langkah sebelum lanjut ke langkah berikutnya: [tujuan]"},
+{t:"Caption dan Hashtag Shorts",p:"Buat 3 pilihan caption dan hashtag untuk video tentang [topik], gaya hangat dan singkat, tanpa clickbait berlebihan."}];
 const MARKET=[
 {n:"FFmpeg",d:"Gratis · LGPL/GPL · encode video",u:"https://ffmpeg.org/"},
 {n:"Blender",d:"Gratis · GPL · 3D dan animasi",u:"https://www.blender.org/"},
